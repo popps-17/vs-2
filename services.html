@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nkosi Nexus | Services</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #151414;
+        --panel: #1b1b1b;
+        --panel-2: #232323;
+        --text: #f1f1f1;
+        --muted: #c5c5c5;
+        --accent: #e8d3a6;
+      }
+      * { box-sizing: border-box; }
+      body { margin: 0; font-family: Arial, sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; }
+      a { color: inherit; text-decoration: none; }
+      .container { width: min(1120px, calc(100% - 2rem)); margin: 0 auto; }
+      .nav { position: sticky; top: 0; z-index: 20; background: rgba(21,20,20,.86); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(255,255,255,.08); }
+      .nav .container { display: flex; justify-content: space-between; align-items: center; padding: 1rem 0; }
+      .brand { display: inline-flex; align-items: center; gap: 0.7rem; font-weight: 700; letter-spacing: .22em; text-transform: uppercase; }
+      .brand-mark { width: 42px; height: 42px; border-radius: 50%; display: inline-grid; place-items: center; background: linear-gradient(135deg, var(--accent), #9d7d35); color: #151414; font-weight: 800; animation: pulse 2.2s infinite; box-shadow: 0 8px 24px rgba(232,211,166,.25); }
+      @keyframes pulse { 0%,100%{ transform: scale(1); } 50%{ transform: scale(1.08); } }
+      .hero { padding: 4rem 0 2rem; }
+      .hero-grid { display: grid; gap: 2rem; align-items: center; grid-template-columns: 1fr 1fr; }
+      .panel { background: linear-gradient(145deg, var(--panel), var(--panel-2)); border: 1px solid rgba(255,255,255,.08); border-radius: 1.5rem; padding: 1.4rem; box-shadow: 0 20px 60px rgba(0,0,0,.25); }
+      .eyebrow { display: inline-block; margin-bottom: .7rem; text-transform: uppercase; letter-spacing: .35em; color: var(--accent); font-size: .82rem; }
+      h1 { font-size: clamp(1.8rem, 3.5vw, 2.7rem); margin: 0 0 .8rem; }
+      .muted { color: var(--muted); }
+      .cards { display: grid; gap: 1rem; margin-top: 1.5rem; }
+      .card { padding: 1rem 1.1rem; border-radius: 1rem; background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.08); }
+      .btn { display: inline-block; margin-top: 1rem; padding: .85rem 1.1rem; border-radius: 999px; background: var(--accent); color: #151414; font-weight: 700; }
+      footer { padding: 2rem 0 3rem; border-top: 1px solid rgba(255,255,255,.08); color: var(--muted); }
+      @media (max-width: 760px) { .hero-grid { grid-template-columns: 1fr; } }
+    </style>
+  </head>
+  <body>
+    <nav class="nav">
+      <div class="container">
+        <a href="landing.html" class="brand">
+          <span class="brand-mark">NN</span>
+          <span>Nkosi Nexus</span>
+        </a>
+        <div class="nav-links" style="display:flex; gap:1rem; flex-wrap:wrap;">
+          <a href="landing.html">Home</a>
+          <a href="login.html">Login</a>
+        </div>
+      </div>
+    </nav>
+
+    <main class="hero">
+      <div class="container hero-grid">
+        <section class="panel">
+          <span class="eyebrow">Services overview</span>
+          <h1>Specialist engineering and construction support for ambitious projects.</h1>
+          <p class="muted">Nkosi Nexus offers focused support for planning, technical review, project leadership, and delivery coordination.</p>
+          <a class="btn" href="landing.html#contact">Request a consultation</a>
+        </section>
+        <section class="panel">
+          <h3 style="margin-top:0;">What we can support</h3>
+          <div class="cards">
+            <div class="card"><strong>Structural planning</strong><div class="muted">Practical design guidance, feasibility review, and technical coordination.</div></div>
+            <div class="card"><strong>Construction leadership</strong><div class="muted">Site oversight, contractor alignment, and milestone control.</div></div>
+            <div class="card"><strong>Project advisory</strong><div class="muted">Strategic advice for complex, high-value, and deadline-sensitive work.</div></div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      <div class="container">© 2026 Nkosi Nexus. All rights reserved.</div>
+    </footer>
+  </body>
+</html>
